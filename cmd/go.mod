@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/sunshineplan/cipher v1.0.8
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
