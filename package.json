@@ -17,12 +17,12 @@
     "@types/pako": "^3.0.0",
     "@vitest/coverage-v8": "^5.1.2",
     "pako": "^3.0.3",
-    "svelte": "^5.61.0",
-    "svelte-check": "^4.8.0",
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.1",
     "sweetalert2": "^11.26.28",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3",
-    "vite": "^8.4.3",
+    "vite": "^8.4.4",
     "vitest": "^5.0.0"
   }
 }
