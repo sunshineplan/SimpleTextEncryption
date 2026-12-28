@@ -19,7 +19,7 @@
     "pako": "^3.0.3",
     "svelte": "^5.63.0",
     "svelte-check": "^4.8.2",
-    "sweetalert2": "^11.26.28",
+    "sweetalert2": "^11.26.29",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3",
     "vite": "^8.4.5",
